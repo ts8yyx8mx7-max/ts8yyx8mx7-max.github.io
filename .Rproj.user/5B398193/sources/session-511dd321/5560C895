@@ -1,0 +1,31 @@
+{
+    "id": "5560C895",
+    "path": "~/website/about.qmd",
+    "project_path": "about.qmd",
+    "type": "quarto_markdown",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1772022745157.0,
+    "source_on_save": true,
+    "relative_order": 2,
+    "properties": {
+        "rmdVisualMode": "false",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "17,71",
+        "scrollLine": "0",
+        "rmdVisualWrapConfigured": "true",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualModeLocation": "745:1181.5999755859375"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1772025210,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1772025210072,
+    "read_only": false,
+    "read_only_alternatives": []
+}

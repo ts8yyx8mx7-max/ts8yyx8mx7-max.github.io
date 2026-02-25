@@ -1,0 +1,97 @@
+---
+title: "Curriculum Vitae"
+page-layout: full
+toc: false
+format:
+  html:
+    theme: cosmo
+    css: cv-styles.css
+    page-layout: full
+---
+
+::::::::::::::: cv-container
+# Jan Spindeldreier
+
+**Master in Statistics**\
+Bielefeld University
+
+------------------------------------------------------------------------
+
+## Education
+
+::::: cv-item
+::: cv-left
+**M. Science Statistics**\
+Bielefeld University, Germany
+:::
+
+::: cv-right
+10/2025 – Present
+:::
+:::::
+
+::::: cv-item
+::: cv-left
+**B. Science Business Administration and Economics**\
+University of Paderborn, Germany
+:::
+
+::: cv-right
+10/2022 – 07/2025
+:::
+:::::
+
+------------------------------------------------------------------------
+
+## Professional Experience
+
+::::: cv-item
+::: cv-left
+**Scientific Assistant**\
+University of Paderborn, Germany
+:::
+
+::: cv-right
+10/2025 – Present
+:::
+:::::
+
+::::: cv-item
+::: cv-left
+**Student Assistant**\
+University of Paderborn, Germany
+:::
+
+::: cv-right
+04/2025 – 09/2025
+:::
+:::::
+
+------------------------------------------------------------------------
+
+## Skills
+
+**Software:** Latex, Stata, SPSS, Typo3, Microsoft Office
+
+------------------------------------------------------------------------
+
+## Certifications
+
+**Typo3**\
+University of Paderborn (2025)
+
+**Latex**\
+University of Paderborn (2025)
+
+**Excel**\
+University of Paderborn (2024)
+
+**Data Protection**\ (2023)
+Complavis Academy
+
+------------------------------------------------------------------------
+
+## Awards
+
+-   Outstanding performance in TAF
+:::::::::::::::
